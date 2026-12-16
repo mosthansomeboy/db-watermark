@@ -1,1 +1,10 @@
-ew0KICAiY2FwaXRhbF9nYWluXzBfdG9fMSI6IDExMzUsDQogICJvcmlnX2NhcGl0YWxfZ2Fpbl9lcV8xIjogMCwNCiAgImNhbmRfdG90YWwiOiAxMDE3NywNCiAgInBlcl9iaXQiOiAxNTkuMDE1NjI1LA0KICAiYml0X2NvdW50c19taW4iOiAxMjcsDQogICJiaXRfY291bnRzX21heCI6IDE4OSwNCiAgImFnZV9yZWxfZXJyX3BjdCI6IDIuOTIyODY4MTcwNTE1MDY2OCwNCiAgImdhbW1hXzA1X2NhbmQiOiAxNTI0OQ0KfQ==
+{
+  "capital_gain_0_to_1": 1135,
+  "orig_capital_gain_eq_1": 0,
+  "cand_total": 10177,
+  "per_bit": 159.015625,
+  "bit_counts_min": 127,
+  "bit_counts_max": 189,
+  "age_rel_err_pct": 2.9228681705150668,
+  "gamma_05_cand": 15249
+}

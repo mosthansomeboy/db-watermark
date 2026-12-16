@@ -1,1 +1,22 @@
-5pWw5o2u6ZuG5Yqg6L29DQrmlbDmja7pm4bop4TmqKE6IDMwNzI1IOadoe+8jOWtl+autTogWydhZ2UnLCAnd29ya2NsYXNzJywgJ2ZubHdndCcsICdlZHVjYXRpb24nLCAnY2FwaXRhbC1nYWluJywgJ2luY29tZScsICdpZCddDQogICBhZ2UgICAgICAgICB3b3JrY2xhc3MgIGZubHdndCAgZWR1Y2F0aW9uICBjYXBpdGFsLWdhaW4gaW5jb21lICBpZA0KMCAgIDM5ICAgICAgICAgU3RhdGUtZ292ICAgNzc1MTYgIEJhY2hlbG9ycyAgICAgICAgICAyMTc0ICA8PTUwSyAgIDENCjEgICA1MCAgU2VsZi1lbXAtbm90LWluYyAgIDgzMzExICBCYWNoZWxvcnMgICAgICAgICAgICAgMCAgPD01MEsgICAyDQoyICAgMzggICAgICAgICAgIFByaXZhdGUgIDIxNTY0NiAgICBIUy1ncmFkICAgICAgICAgICAgIDAgIDw9NTBLICAgMw0KMyAgIDUzICAgICAgICAgICBQcml2YXRlICAyMzQ3MjEgICAgICAgMTF0aCAgICAgICAgICAgICAwICA8PTUwSyAgIDQNCjQgICAyOCAgICAgICAgICAgUHJpdmF0ZSAgMzM4NDA5ICBCYWNoZWxvcnMgICAgICAgICAgICAgMCAgPD01MEsgICA1DQrooqvkv67mlLnlhYPnu4TmlbA6IDUwMzYgLyAzMDcyNSA9IDAuMTYzOQ0K5ZCE5bGe5oCn6KKr5L+u5pS55qyh5pWwOiB7J2FnZSc6IDI1MTQsICdmbmx3Z3QnOiAxMjczLCAnY2FwaXRhbC1nYWluJzogMTI0OX0NCuaVsOWAvOaUueWKqOW5heW6pjogfM6UfCDlnYflgLwgPSAxLjAwMDAsIOacgOWkpyA9IDENCuiHqumqjOivgeWMuemFjeeOhyDPhCA9IDEuMDAwMCAgKG1hdGNoPTEwMTc3LCBtaXNtYXRjaD0wKQ0K6ZSZ6K+v5a+G6ZKl5o+Q5Y+WIM+EID0gMC41MTUxDQrmlbDmja7mlYjnlKjor4TkvLA6DQogIGFnZSAgICAgICAgICAg5Z2H5YC85Y+Y5YyWICswLjAwNjI2NiUgICDmoIflh4blt67lj5jljJYgKzAuMDQ0NjYxJSAgIGNvcnIoYWdlLWZubHdndCkgLTAuMDc2NjI44oaSLTAuMDc2NTYzICjOlD0rNi40NWUtMDUpDQogIGZubHdndCAgICAgICAg5Z2H5YC85Y+Y5YyWICswLjAwMDAwMSUgICDmoIflh4blt67lj5jljJYgKzAuMDAwMDAwJSAgIGNvcnIoZm5sd2d0LWNhcGl0YWwtZ2FpbikgLTAuMDAwMjAw4oaSLTAuMDAwMjAxICjOlD0tMS4zNGUtMDcpDQogIGNhcGl0YWwtZ2FpbiAg5Z2H5YC85Y+Y5YyWICswLjAwMzQ2NCUgICDmoIflh4blt67lj5jljJYgLTAuMDAwMDg1JSAgIGNvcnIoY2FwaXRhbC1nYWluLWFnZSkgMC4wODA0MjDihpIwLjA4MDQ4MCAozpQ9KzUuOTdlLTA1KQ0K5LiJ57G75pS75Ye75qOA5rWL57uT5p6cOg0KICDlrZDpm4bliKDpmaQ6IDEwJeKGkjEuMDAwMCwgMjAl4oaSMS4wMDAwLCAzMCXihpIxLjAwMDAsIDQwJeKGkjEuMDAwMCwgNTAl4oaSMS4wMDAwLCA2MCXihpIxLjAwMDAsIDcwJeKGkjEuMDAwMA0KICDlsZ7mgKfph43mjpI6IDEwJeKGkjEuMDAwMCwgMjAl4oaSMS4wMDAwLCAzMCXihpIxLjAwMDAsIDQwJeKGkjEuMDAwMCwgNTAl4oaSMS4wMDAwLCA2MCXihpIxLjAwMDAsIDcwJeKGkjEuMDAwMA0KICDmj5LlhaXnqIDph4o6IDEwJeKGkjAuOTU1NSwgMjAl4oaSMC45MTgyLCAzMCXihpIwLjg4NTIsIDQwJeKGkjAuODU4OCwgNTAl4oaSMC44MzU1LCA2MCXihpIwLjgxNTUsIDcwJeKGkjAuNzk2OA0K5YCZ6YCJ5YWD57uE5pWw77yIzrM9MC4z77yJOiAxMDE3Nw==
+数据集加载
+数据集规模: 30725 条，字段: ['age', 'workclass', 'fnlwgt', 'education', 'capital-gain', 'income', 'id']
+   age         workclass  fnlwgt  education  capital-gain income  id
+0   39         State-gov   77516  Bachelors          2174  <=50K   1
+1   50  Self-emp-not-inc   83311  Bachelors             0  <=50K   2
+2   38           Private  215646    HS-grad             0  <=50K   3
+3   53           Private  234721       11th             0  <=50K   4
+4   28           Private  338409  Bachelors             0  <=50K   5
+被修改元组数: 5036 / 30725 = 0.1639
+各属性被修改次数: {'age': 2514, 'fnlwgt': 1273, 'capital-gain': 1249}
+数值改动幅度: |Δ| 均值 = 1.0000, 最大 = 1
+自验证匹配率 τ = 1.0000  (match=10177, mismatch=0)
+错误密钥提取 τ = 0.5151
+数据效用评估:
+  age           均值变化 +0.006266%   标准差变化 +0.044661%   corr(age-fnlwgt) -0.076628→-0.076563 (Δ=+6.45e-05)
+  fnlwgt        均值变化 +0.000001%   标准差变化 +0.000000%   corr(fnlwgt-capital-gain) -0.000200→-0.000201 (Δ=-1.34e-07)
+  capital-gain  均值变化 +0.003464%   标准差变化 -0.000085%   corr(capital-gain-age) 0.080420→0.080480 (Δ=+5.97e-05)
+三类攻击检测结果:
+  子集删除: 10%→1.0000, 20%→1.0000, 30%→1.0000, 40%→1.0000, 50%→1.0000, 60%→1.0000, 70%→1.0000
+  属性重排: 10%→1.0000, 20%→1.0000, 30%→1.0000, 40%→1.0000, 50%→1.0000, 60%→1.0000, 70%→1.0000
+  插入稀释: 10%→0.9555, 20%→0.9182, 30%→0.8852, 40%→0.8588, 50%→0.8355, 60%→0.8155, 70%→0.7968
+候选元组数（γ=0.3）: 10177

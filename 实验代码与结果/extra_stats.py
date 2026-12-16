@@ -1,1 +1,50 @@
-IiIi6KGl5YWF57uf6K6h77ya55So5LqO5oql5ZGK5Lit55qE6Iul5bmy5a6a6YeP5o+P6L+w44CCIiIiCgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgoKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSB3YXRlcm1hcmsgaW1wb3J0IEtFWSwgR0FNTUEsIEVNQkVEX0FUVFJTLCBsb2FkX2FkdWx0LCBlbWJlZF93YXRlcm1hcmsKCndtX2ludCA9IDB4QjE5QjRBNkMzRDdFMkYwMQp3bV9iaXRzID0gWyh3bV9pbnQgPj4gKDYzIC0gaSkpICYgMSBmb3IgaSBpbiByYW5nZSg2NCldCgpkZiA9IGxvYWRfYWR1bHQoImFkdWx0LmNzdiIpCmRmX21hcmtlZCwgbW9kaWZpZWQgPSBlbWJlZF93YXRlcm1hcmsoZGYsIEtFWSwgd21fYml0cywgZ2FtbWE9R0FNTUEpCgptb2RzID0gcGQuRGF0YUZyYW1lKG1vZGlmaWVkLCBjb2x1bW5zPVsiaWR4IiwgImF0dHIiLCAib2xkIiwgIm5ldyJdKQpjZyA9IG1vZHNbbW9kcy5hdHRyID09ICJjYXBpdGFsLWdhaW4iXQp6ZXJvX3RvX29uZSA9IGludCgoKGNnLm9sZCA9PSAwKSAmIChjZy5uZXcgPT0gMSkpLnN1bSgpKQoKIyDljp/lp4vmlbDmja7kuK0gY2FwaXRhbC1nYWluID09IDEg55qE5p2h5pWwCm9yaWdfb25lID0gaW50KChkZlsiY2FwaXRhbC1nYWluIl0gPT0gMSkuc3VtKCkpCgojIOavj+S4quawtOWNsOS9jeW5s+Wdh+iiq+WkmuWwkeWAmemAieWFg+e7hOimhueblgpOID0gaW50KDEgLyBHQU1NQSkKY2FuZCA9IFtpbnQoaGFzaGxpYi5zaGEyNTYoKHN0cihpKSArIEtFWSkuZW5jb2RlKCkpLmhleGRpZ2VzdCgpLCAxNikKICAgICAgICBmb3IgaSBpbiByYW5nZSgxLCBsZW4oZGYpICsgMSldCmNhbmQgPSBbaCBmb3IgaCBpbiBjYW5kIGlmIGggJSBOID09IDBdCnBlcl9iaXQgPSBsZW4oY2FuZCkgLyBsZW4od21fYml0cykKYml0X2NvdW50cyA9IFswXSAqIGxlbih3bV9iaXRzKQpmb3IgaCBpbiBjYW5kOgogICAgYml0X2NvdW50c1soaCA+PiAxKSAlIGxlbih3bV9iaXRzKV0gKz0gMQoKIyBhZ2Ug6KKr5L+u5pS5IDEg5Liq5Y2V5L2N55qE55u45a+56K+v5beuCmFnZV9tb2QgPSBtb2RzW21vZHMuYXR0ciA9PSAiYWdlIl0KcmVsID0gKChhZ2VfbW9kLm5ldyAtIGFnZV9tb2Qub2xkKS5hYnMoKSAvIGFnZV9tb2Qub2xkKS5tZWFuKCkgKiAxMDAKCm91dCA9IHsKICAgICJjYXBpdGFsX2dhaW5fMF90b18xIjogemVyb190b19vbmUsCiAgICAib3JpZ19jYXBpdGFsX2dhaW5fZXFfMSI6IG9yaWdfb25lLAogICAgImNhbmRfdG90YWwiOiBsZW4oY2FuZCksCiAgICAicGVyX2JpdCI6IHBlcl9iaXQsCiAgICAiYml0X2NvdW50c19taW4iOiBtaW4oYml0X2NvdW50cyksCiAgICAiYml0X2NvdW50c19tYXgiOiBtYXgoYml0X2NvdW50cyksCiAgICAiYWdlX3JlbF9lcnJfcGN0IjogcmVsLAogICAgImdhbW1hXzA1X2NhbmQiOiBzdW0oMSBmb3IgaSBpbiByYW5nZSgxLCBsZW4oZGYpICsgMSkKICAgICAgICAgICAgICAgICAgICAgICAgIGlmIGludChoYXNobGliLnNoYTI1Nigoc3RyKGkpICsgS0VZKS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksIDE2KSAlIDIgPT0gMCksCn0KcHJpbnQoanNvbi5kdW1wcyhvdXQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQp3aXRoIG9wZW4oImV4dHJhX3N0YXRzLmpzb24iLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICBqc29uLmR1bXAob3V0LCBmLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKQo=
+"""补充统计：用于报告中的若干定量描述。"""
+
+import hashlib
+import json
+
+import pandas as pd
+
+from watermark import KEY, GAMMA, EMBED_ATTRS, load_adult, embed_watermark
+
+wm_int = 0xB19B4A6C3D7E2F01
+wm_bits = [(wm_int >> (63 - i)) & 1 for i in range(64)]
+
+df = load_adult("adult.csv")
+df_marked, modified = embed_watermark(df, KEY, wm_bits, gamma=GAMMA)
+
+mods = pd.DataFrame(modified, columns=["idx", "attr", "old", "new"])
+cg = mods[mods.attr == "capital-gain"]
+zero_to_one = int(((cg.old == 0) & (cg.new == 1)).sum())
+
+# 原始数据中 capital-gain == 1 的条数
+orig_one = int((df["capital-gain"] == 1).sum())
+
+# 每个水印位平均被多少候选元组覆盖
+N = int(1 / GAMMA)
+cand = [int(hashlib.sha256((str(i) + KEY).encode()).hexdigest(), 16)
+        for i in range(1, len(df) + 1)]
+cand = [h for h in cand if h % N == 0]
+per_bit = len(cand) / len(wm_bits)
+bit_counts = [0] * len(wm_bits)
+for h in cand:
+    bit_counts[(h >> 1) % len(wm_bits)] += 1
+
+# age 被修改 1 个单位的相对误差
+age_mod = mods[mods.attr == "age"]
+rel = ((age_mod.new - age_mod.old).abs() / age_mod.old).mean() * 100
+
+out = {
+    "capital_gain_0_to_1": zero_to_one,
+    "orig_capital_gain_eq_1": orig_one,
+    "cand_total": len(cand),
+    "per_bit": per_bit,
+    "bit_counts_min": min(bit_counts),
+    "bit_counts_max": max(bit_counts),
+    "age_rel_err_pct": rel,
+    "gamma_05_cand": sum(1 for i in range(1, len(df) + 1)
+                         if int(hashlib.sha256((str(i) + KEY).encode()).hexdigest(), 16) % 2 == 0),
+}
+print(json.dumps(out, ensure_ascii=False, indent=2))
+with open("extra_stats.json", "w", encoding="utf-8") as f:
+    json.dump(out, f, ensure_ascii=False, indent=2)

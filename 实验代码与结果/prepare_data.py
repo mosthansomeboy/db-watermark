@@ -1,1 +1,38 @@
-IiIi5oqKIFVDSSBBZHVsdCDljp/lp4vmlbDmja7mlbTnkIbmiJDmnKzlrp7pqozkvb/nlKjnmoQgYWR1bHQuY3N277yINyDliJfvvIzml6DooajlpLTvvInjgIIKCuWOn+WniyBhZHVsdC5kYXRhIOWFsSAxNSDliJfvvIzmnKzlrp7pqozlj6rkv53nlZkgYWdl44CBd29ya2NsYXNz44CBZm5sd2d044CBZWR1Y2F0aW9u44CBCmNhcGl0YWwtZ2FpbuOAgWluY29tZSDlha3kuKrlrZfmrrXvvIzlubblnKjpppbliJfmlL7kuIDkuKrljaDkvY0gaWTvvIjlkI7nu63nlLEgbG9hZF9hZHVsdCDph43mlrDnvJblj7fvvInjgIIKIiIiCgppbXBvcnQgbnVtcHkgYXMgbnAKaW1wb3J0IHBhbmRhcyBhcyBwZAoKQ09MUyA9IFsiYWdlIiwgIndvcmtjbGFzcyIsICJmbmx3Z3QiLCAiZWR1Y2F0aW9uIiwgImVkdWNhdGlvbi1udW0iLAogICAgICAgICJtYXJpdGFsLXN0YXR1cyIsICJvY2N1cGF0aW9uIiwgInJlbGF0aW9uc2hpcCIsICJyYWNlIiwgInNleCIsCiAgICAgICAgImNhcGl0YWwtZ2FpbiIsICJjYXBpdGFsLWxvc3MiLCAiaG91cnMtcGVyLXdlZWsiLCAibmF0aXZlLWNvdW50cnkiLAogICAgICAgICJpbmNvbWUiXQoKS0VFUCA9IFsiYWdlIiwgIndvcmtjbGFzcyIsICJmbmx3Z3QiLCAiZWR1Y2F0aW9uIiwgImNhcGl0YWwtZ2FpbiIsICJpbmNvbWUiXQoKCmRlZiBtYWluKHJhdz0iYWR1bHQuZGF0YSIsIG91dD0iYWR1bHQuY3N2Iik6CiAgICBkZiA9IHBkLnJlYWRfY3N2KHJhdywgaGVhZGVyPU5vbmUsIG5hbWVzPUNPTFMsIHNraXBpbml0aWFsc3BhY2U9VHJ1ZSkKICAgIHByaW50KGYi5Y6f5aeL6K6w5b2V5pWwOiB7bGVuKGRmKX0iKQoKICAgIGRmID0gZGZbS0VFUF0KICAgICMg5Y6f5aeL5pWw5o2u6YeM57y65aSx5YC857uf5LiA5qCH6K6w5Li6ICI/Iu+8jOebtOaOpeS4ouW8g+WQq+e8uuWkseWAvOeahOihjAogICAgbl9iZWZvcmUgPSBsZW4oZGYpCiAgICBkZiA9IGRmLnJlcGxhY2UoIj8iLCBucC5uYW4pLmRyb3BuYSgpCiAgICBwcmludChmIuWJlOmZpOe8uuWkseWAvDoge25fYmVmb3JlfSAtPiB7bGVuKGRmKX0iKQoKICAgIGRmID0gZGYucmVzZXRfaW5kZXgoZHJvcD1UcnVlKQogICAgZGYuaW5zZXJ0KDAsICJwayIsIG5wLmFyYW5nZSgxLCBsZW4oZGYpICsgMSkpCgogICAgZGYudG9fY3N2KG91dCwgaW5kZXg9RmFsc2UsIGhlYWRlcj1GYWxzZSkKICAgIHByaW50KGYi5bey5YaZ5Ye6IHtvdXR9OiB7ZGYuc2hhcGVbMF19IOihjCDDlyB7ZGYuc2hhcGVbMV19IOWIlyIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIGltcG9ydCBzeXMKCiAgICBtYWluKCpzeXMuYXJndlsxOjNdKQo=
+"""把 UCI Adult 原始数据整理成本实验使用的 adult.csv（7 列，无表头）。
+
+原始 adult.data 共 15 列，本实验只保留 age、workclass、fnlwgt、education、
+capital-gain、income 六个字段，并在首列放一个占位 id（后续由 load_adult 重新编号）。
+"""
+
+import numpy as np
+import pandas as pd
+
+COLS = ["age", "workclass", "fnlwgt", "education", "education-num",
+        "marital-status", "occupation", "relationship", "race", "sex",
+        "capital-gain", "capital-loss", "hours-per-week", "native-country",
+        "income"]
+
+KEEP = ["age", "workclass", "fnlwgt", "education", "capital-gain", "income"]
+
+
+def main(raw="adult.data", out="adult.csv"):
+    df = pd.read_csv(raw, header=None, names=COLS, skipinitialspace=True)
+    print(f"原始记录数: {len(df)}")
+
+    df = df[KEEP]
+    # 原始数据里缺失值统一标记为 "?"，直接丢弃含缺失值的行
+    n_before = len(df)
+    df = df.replace("?", np.nan).dropna()
+    print(f"剔除缺失值: {n_before} -> {len(df)}")
+
+    df = df.reset_index(drop=True)
+    df.insert(0, "pk", np.arange(1, len(df) + 1))
+
+    df.to_csv(out, index=False, header=False)
+    print(f"已写出 {out}: {df.shape[0]} 行 × {df.shape[1]} 列")
+
+
+if __name__ == "__main__":
+    import sys
+
+    main(*sys.argv[1:3])

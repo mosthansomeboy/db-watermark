@@ -1,1 +1,294 @@
-IiIiQ0Ig5ZOI5biM5YiG57uE5rC05Y2w77ya5bWM5YWl44CB5o+Q5Y+W44CB5LiJ57G75pS75Ye744CB5pWw5o2u5pWI55So6K+E5Lyw5LiO5Y+v6KeG5YyW44CCCgrlr7nlupTjgIrlrp7pqowyIOaVsOaNruW6k+awtOWNsOS4juaJgOacieadg+i/vei4quOAi+aMh+WvvOS5puesrOWbm+eroOS4juesrOS6lOeroOOAggrov5DooYzmlrnlvI/vvJpweXRob24gd2F0ZXJtYXJrLnB5Cui+k+WHuu+8muaOp+WItuWPsOaXpeW/l+OAgXJlc3VsdHMuanNvbuOAgemygeajkuaAp+absue6vyByb2J1c3RuZXNzLnBuZ+OAgeaViOeUqOWvueavlCB1dGlsaXR5X2NvbXBhcmUucG5nCiIiIgoKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCgppbXBvcnQgbWF0cGxvdGxpYgptYXRwbG90bGliLnVzZSgiQWdnIikKaW1wb3J0IG1hdHBsb3RsaWIucHlwbG90IGFzIHBsdAppbXBvcnQgbnVtcHkgYXMgbnAKaW1wb3J0IHBhbmRhcyBhcyBwZAoKIyAtLS0tLS0tLS0tIOS4reaWh+Wtl+S9k++8iFdpbmRvd3PvvIkgLS0tLS0tLS0tLQpwbHQucmNQYXJhbXNbImZvbnQuc2Fucy1zZXJpZiJdID0gWyJNaWNyb3NvZnQgWWFIZWkiLCAiU2ltSGVpIiwgIkRlamFWdSBTYW5zIl0KcGx0LnJjUGFyYW1zWyJheGVzLnVuaWNvZGVfbWludXMiXSA9IEZhbHNlCgpLRVkgPSAiQmlnRGF0YVNlY3VyaXR5LTIwMjYtRXhwQiIKR0FNTUEgPSAwLjMKVF9ERVRFQ1QgPSAwLjc1CkVNQkVEX0FUVFJTID0gKCJhZ2UiLCAiZm5sd2d0IiwgImNhcGl0YWwtZ2FpbiIpCgoKIyAtLS0tLS0tLS0tIOatpemqpOS4gO+8muaVsOaNruWKoOi9veS4jumihOWkhOeQhiAtLS0tLS0tLS0tCmRlZiBsb2FkX2FkdWx0KHBhdGg9ImFkdWx0LmNzdiIpOgogICAgIiIi6K+75Y+W6aKE5aSE55CG5ZCO55qEIGFkdWx0LmNzdu+8jOihpeiHquWinuS4u+mUriBpZOOAgiIiIgogICAgZGYgPSBwZC5yZWFkX2NzdihwYXRoLCBoZWFkZXI9Tm9uZSwgc2tpcGluaXRpYWxzcGFjZT1UcnVlKQogICAgZGYuY29sdW1ucyA9IFsicGsiLCAiYWdlIiwgIndvcmtjbGFzcyIsICJmbmx3Z3QiLCAiZWR1Y2F0aW9uIiwKICAgICAgICAgICAgICAgICAgImNhcGl0YWwtZ2FpbiIsICJpbmNvbWUiXQogICAgZGYgPSBkZi5kcm9wbmEoKS5yZXNldF9pbmRleChkcm9wPVRydWUpCiAgICBkZlsiaWQiXSA9IG5wLmFyYW5nZSgxLCBsZW4oZGYpICsgMSkKICAgIGRmID0gZGYuZHJvcChjb2x1bW5zPVsicGsiXSkKICAgIHJldHVybiBkZgoKCiMgLS0tLS0tLS0tLSDmraXpqqTkuozvvJrmsLTljbDltYzlhaUgLS0tLS0tLS0tLQpkZWYgZW1iZWRfd2F0ZXJtYXJrKGRmLCBrZXksIHdtX2JpdHMsIGdhbW1hPTAuMywgZW1iZWRfYXR0cnM9RU1CRURfQVRUUlMpOgogICAgIiIi5ZyoIGRmIOS4iuW1jOWFpeawtOWNsO+8jOi/lOWbnu+8iOWQq+awtOWNsOaVsOaNrumbhiwg6KKr5L+u5pS55YWD57uE5YiX6KGo77yJ44CCCgogICAg5LiO5o+Q5Y+W5L6n55qE57qm5a6a77ya5YCZ6YCJ5YWD57uE55qEIExTQiDkuIDlvovooqvnva7kuLror6XlhYPnu4Tlr7nlupTnmoTmsLTljbDkvY0gd21baV3vvIwKICAgIOaPkOWPluaXtuebtOaOpeavlOi+gyBMU0Ig5LiOIHdtW2ldIOWNs+WPr+WIpOWumuWMuemFjeOAguiLpeWPquWBmiLnv7vovawgTFNCIuiAjOS4jeeci+ebruagh+WAvO+8jAogICAg5o+Q5Y+W56uv55qE5q+U6L6D5YWz57O75Lya5LiO5bWM5YWl56uv6ZSZ5L2N77yM6Ieq6aqM6K+B5Yy56YWN546H5Lya6YCA5YyW5YiwIDAuNSDpmYTov5HjgIIKICAgICIiIgogICAgZGZfbWFya2VkID0gZGYuY29weSgpCiAgICBMID0gbGVuKHdtX2JpdHMpCiAgICBOID0gaW50KDEgLyBnYW1tYSkgICAgICAgICAgICAgICAgICAgICAgICMg5qih5pWwIE4gPSAxL86zCiAgICBtb2RpZmllZCA9IFtdCgogICAgZm9yIGlkeCwgcm93IGluIGRmX21hcmtlZC5pdGVycm93cygpOgogICAgICAgIHBrID0gc3RyKGludChyb3dbImlkIl0pKQogICAgICAgIGggPSBpbnQoaGFzaGxpYi5zaGEyNTYoKHBrICsga2V5KS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksIDE2KQogICAgICAgIGlmIGggJSBOICE9IDA6ICAgICAgICAgICAgICAgICAgICAgICAjIOmdnuWAmemAieWFg+e7hO+8jOi3s+i/hwogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG1hcmsgPSBoICYgMSAgICAgICAgICAgICAgICAgICAgICAgICAjIOagh+iusOS9je+8iOeUqOS6juWMuuWIhuWQjOS4gOawtOWNsOS9jeeahOWkmuadoeWFg+e7hO+8iQogICAgICAgIGkgPSAoaCA+PiAxKSAlIEwgICAgICAgICAgICAgICAgICAgICAjIOWvueW6lOeahOawtOWNsOS9jee0ouW8lQogICAgICAgIHRhcmdldCA9IHdtX2JpdHNbaV0gXiBtYXJrICAgICAgICAgICAjIOagh+iusOS9jeWPguS4jue/u+i9rO+8jOetieaViOS6jiB3bVtpXSDnmoTpmo/mnLrljJbniYjmnKwKICAgICAgICAjIOWxnuaAp+S4i+agh+S4jeiDveeUqCBoICUgbGVu77yM5Zug5Li65YCZ6YCJ5YWD57uE5ruh6LazIGggJSBOID09IDDvvIxOIOaBsOS4uuWxnuaAp+S4quaVsOaXtuS8muiiq+mUgeatuwogICAgICAgIGF0dHIgPSBlbWJlZF9hdHRyc1soaCA+PiAyKSAlIGxlbihlbWJlZF9hdHRycyldCiAgICAgICAgb2xkX3ZhbCA9IGludChyb3dbYXR0cl0pCiAgICAgICAgaWYgKG9sZF92YWwgJiAxKSAhPSB0YXJnZXQ6ICAgICAgICAgICMg5Y+q5ZyoIExTQiDkuI7nm67moIfkuI3kuIDoh7Tml7bmlLnliqggwrExCiAgICAgICAgICAgIG5ld192YWwgPSBvbGRfdmFsICsgMSBpZiAob2xkX3ZhbCAmIDEpID09IDAgZWxzZSBvbGRfdmFsIC0gMQogICAgICAgICAgICBkZl9tYXJrZWQuYXRbaWR4LCBhdHRyXSA9IG5ld192YWwKICAgICAgICAgICAgbW9kaWZpZWQuYXBwZW5kKChpZHgsIGF0dHIsIG9sZF92YWwsIG5ld192YWwpKQoKICAgIHJldHVybiBkZl9tYXJrZWQsIG1vZGlmaWVkCgoKIyAtLS0tLS0tLS0tIOatpemqpOS4ie+8muawtOWNsOaPkOWPluS4jumqjOivgSAtLS0tLS0tLS0tCmRlZiBleHRyYWN0X3dhdGVybWFyayhkZl9zdXNwZWN0LCBrZXksIHdtX2JpdHMsIGdhbW1hPTAuMywgZW1iZWRfYXR0cnM9RU1CRURfQVRUUlMpOgogICAgIiIi5LuO5Y+v55aR5pWw5o2u6ZuG5Lit5o+Q5Y+W5rC05Y2w77yM6L+U5Zue77yI5Yy56YWN546HIM+ELCDljLnphY3mlbAsIOS4jeWMuemFjeaVsO+8ieOAgiIiIgogICAgTCA9IGxlbih3bV9iaXRzKQogICAgTiA9IGludCgxIC8gZ2FtbWEpCiAgICBtYXRjaCA9IG1pc21hdGNoID0gMAoKICAgIGZvciBfLCByb3cgaW4gZGZfc3VzcGVjdC5pdGVycm93cygpOgogICAgICAgIHBrID0gc3RyKGludChyb3dbImlkIl0pKQogICAgICAgIGggPSBpbnQoaGFzaGxpYi5zaGEyNTYoKHBrICsga2V5KS5lbmNvZGUoKSkuaGV4ZGlnZXN0KCksIDE2KQogICAgICAgIGlmIGggJSBOICE9IDA6ICAgICAgICAgICAgICAgICAgICAgICAjIOmdnuWAmemAieWFg+e7hO+8jOS4jeWPguS4juavlOWvuQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG1hcmsgPSBoICYgMQogICAgICAgIGkgPSAoaCA+PiAxKSAlIEwKICAgICAgICB0YXJnZXQgPSB3bV9iaXRzW2ldIF4gbWFyawogICAgICAgIGF0dHIgPSBlbWJlZF9hdHRyc1soaCA+PiAyKSAlIGxlbihlbWJlZF9hdHRycyldCiAgICAgICAgaWYgKGludChyb3dbYXR0cl0pICYgMSkgPT0gdGFyZ2V0OgogICAgICAgICAgICBtYXRjaCArPSAxCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbWlzbWF0Y2ggKz0gMQoKICAgIHRvdGFsID0gbWF0Y2ggKyBtaXNtYXRjaAogICAgcmV0dXJuIChtYXRjaCAvIHRvdGFsIGlmIHRvdGFsIGVsc2UgMC4wKSwgbWF0Y2gsIG1pc21hdGNoCgoKIyAtLS0tLS0tLS0tIOS4ieexu+aUu+WHuyAtLS0tLS0tLS0tCmRlZiBhdHRhY2tfc3Vic2V0X2RlbGV0ZShkZiwgcmF0aW8sIHNlZWQ9NDIpOgogICAgcm5nID0gbnAucmFuZG9tLlJhbmRvbVN0YXRlKHNlZWQpCiAgICBkcm9wX2lkeCA9IHJuZy5jaG9pY2UoZGYuaW5kZXgsIHNpemU9aW50KGxlbihkZikgKiByYXRpbyksIHJlcGxhY2U9RmFsc2UpCiAgICByZXR1cm4gZGYuZHJvcChpbmRleD1kcm9wX2lkeCkucmVzZXRfaW5kZXgoZHJvcD1UcnVlKQoKCmRlZiBhdHRhY2tfYXR0cl9yZXNvcnQoZGYsIHNlZWQ9NDIpOgogICAgcm5nID0gbnAucmFuZG9tLlJhbmRvbVN0YXRlKHNlZWQpCiAgICBjb2xzID0gW2MgZm9yIGMgaW4gZGYuY29sdW1ucyBpZiBjICE9ICJpZCJdCiAgICBybmcuc2h1ZmZsZShjb2xzKQogICAgcmV0dXJuIGRmW1siaWQiXSArIGNvbHNdLnNhbXBsZShmcmFjPTEsIHJhbmRvbV9zdGF0ZT1zZWVkKS5yZXNldF9pbmRleChkcm9wPVRydWUpCgoKZGVmIGF0dGFja19pbnNlcnQoZGYsIHJhdGlvLCBzZWVkPTQyKToKICAgIHJuZyA9IG5wLnJhbmRvbS5SYW5kb21TdGF0ZShzZWVkKQogICAgbiA9IGludChsZW4oZGYpICogcmF0aW8pCiAgICBtYXhfaWQgPSBpbnQoZGZbImlkIl0ubWF4KCkpCiAgICByb3dzID0gW3sKICAgICAgICAiaWQiOiBtYXhfaWQgKyAxICsgaSwKICAgICAgICAiYWdlIjogcm5nLnJhbmRpbnQoMTcsIDkwKSwKICAgICAgICAid29ya2NsYXNzIjogIlByaXZhdGUiLAogICAgICAgICJmbmx3Z3QiOiBybmcucmFuZGludCgxMDAwMCwgNTAwMDAwKSwKICAgICAgICAiZWR1Y2F0aW9uIjogIkhTLWdyYWQiLAogICAgICAgICJjYXBpdGFsLWdhaW4iOiBybmcuY2hvaWNlKFswLCAyMTc0LCA1MTc4LCA3Njg4XSksCiAgICAgICAgImluY29tZSI6ICI8PTUwSyIsCiAgICB9IGZvciBpIGluIHJhbmdlKG4pXQogICAgcmV0dXJuIHBkLmNvbmNhdChbZGYsIHBkLkRhdGFGcmFtZShyb3dzKV0sIGlnbm9yZV9pbmRleD1UcnVlKQoKCiMgLS0tLS0tLS0tLSDmraXpqqTlm5vvvJrmlbDmja7mlYjnlKjor4TkvLAgLS0tLS0tLS0tLQpQQUlSUyA9IHsKICAgICJhZ2UiOiAoImFnZSIsICJmbmx3Z3QiKSwKICAgICJmbmx3Z3QiOiAoImZubHdndCIsICJjYXBpdGFsLWdhaW4iKSwKICAgICJjYXBpdGFsLWdhaW4iOiAoImNhcGl0YWwtZ2FpbiIsICJhZ2UiKSwKfQoKCmRlZiB1dGlsaXR5X2V2YWwoZGZfb3JpZywgZGZfbWFya2VkLCBhdHRycz1FTUJFRF9BVFRSUyk6CiAgICAiIiLlnYflgLzjgIHmoIflh4blt67mjInlsZ7mgKfnu5/orqHvvJvnm7jlhbPns7vmlbDlj5bkuIDkuKrljIXlkKvor6XlsZ7mgKfnmoTlsZ7mgKflr7njgIIiIiIKICAgIHJvd3MgPSBbXQogICAgZm9yIGEgaW4gYXR0cnM6CiAgICAgICAgbTEsIG0yID0gZGZfb3JpZ1thXS5tZWFuKCksIGRmX21hcmtlZFthXS5tZWFuKCkKICAgICAgICBzMSwgczIgPSBkZl9vcmlnW2FdLnN0ZCgpLCBkZl9tYXJrZWRbYV0uc3RkKCkKICAgICAgICB4LCB5ID0gUEFJUlNbYV0KICAgICAgICBjMSA9IGRmX29yaWdbeF0uY29ycihkZl9vcmlnW3ldKQogICAgICAgIGMyID0gZGZfbWFya2VkW3hdLmNvcnIoZGZfbWFya2VkW3ldKQogICAgICAgIHJvd3MuYXBwZW5kKHsKICAgICAgICAgICAgImF0dHIiOiBhLAogICAgICAgICAgICAibWVhbl9wY3QiOiAobTIgLSBtMSkgLyBtMSAqIDEwMCwKICAgICAgICAgICAgInN0ZF9wY3QiOiAoczIgLSBzMSkgLyBzMSAqIDEwMCwKICAgICAgICAgICAgImNvcnJfcGFpciI6IGYie3h9LXt5fSIsCiAgICAgICAgICAgICJjb3JyX2JlZm9yZSI6IGMxLAogICAgICAgICAgICAiY29ycl9hZnRlciI6IGMyLAogICAgICAgICAgICAiY29ycl9kZWx0YSI6IGMyIC0gYzEsCiAgICAgICAgfSkKICAgIHJldHVybiByb3dzCgoKIyAtLS0tLS0tLS0tIOatpemqpOS6lO+8muWPr+inhuWMliAtLS0tLS0tLS0tCmRlZiBwbG90X3V0aWxpdHkoZGYsIGRmX21hcmtlZCwgb3V0PSJ1dGlsaXR5X2NvbXBhcmUucG5nIik6CiAgICBmaWcsIGF4ZXMgPSBwbHQuc3VicGxvdHMoMSwgMiwgZmlnc2l6ZT0oMTEsIDQuMiksIGNvbnN0cmFpbmVkX2xheW91dD1UcnVlKQogICAgYXhlc1swXS5oaXN0KGRmWyJhZ2UiXSwgYmlucz00MCwgYWxwaGE9MC42LCBsYWJlbD0i5Y6f5aeL5pWw5o2uIiwgY29sb3I9IiM1QjhEQjgiKQogICAgYXhlc1swXS5oaXN0KGRmX21hcmtlZFsiYWdlIl0sIGJpbnM9NDAsIGFscGhhPTAuNiwgbGFiZWw9IuWQq+awtOWNsOaVsOaNriIsIGNvbG9yPSIjRDRBMDMwIikKICAgIGF4ZXNbMF0uc2V0X3hsYWJlbCgiYWdlIikKICAgIGF4ZXNbMF0uc2V0X3lsYWJlbCgi6aKR5qyhIikKICAgIGF4ZXNbMF0uc2V0X3RpdGxlKCJhZ2Ug5YiG5biD5a+55q+UIikKICAgIGF4ZXNbMF0ubGVnZW5kKCkKCiAgICBheGVzWzFdLnNjYXR0ZXIoZGZbImFnZSJdWzozMDAwXSwgZGZbImZubHdndCJdWzozMDAwXSwKICAgICAgICAgICAgICAgICAgICBzPTQsIGFscGhhPTAuNCwgbGFiZWw9IuWOn+WniyIsIGNvbG9yPSIjNUI4REI4IikKICAgIGF4ZXNbMV0uc2NhdHRlcihkZl9tYXJrZWRbImFnZSJdWzozMDAwXSwgZGZfbWFya2VkWyJmbmx3Z3QiXVs6MzAwMF0sCiAgICAgICAgICAgICAgICAgICAgcz00LCBhbHBoYT0wLjQsIGxhYmVsPSLlkKvmsLTljbAiLCBjb2xvcj0iI0Q0QTAzMCIpCiAgICBheGVzWzFdLnNldF94bGFiZWwoImFnZSIpCiAgICBheGVzWzFdLnNldF95bGFiZWwoImZubHdndCIpCiAgICBheGVzWzFdLnNldF90aXRsZSgiYWdlIMOXIGZubHdndCDmlaPngrnlr7nmr5QiKQogICAgYXhlc1sxXS5sZWdlbmQoKQoKICAgIGZpZy5zYXZlZmlnKG91dCwgZHBpPTMwMCkKICAgIHBsdC5jbG9zZShmaWcpCgoKZGVmIHBsb3Rfcm9idXN0bmVzcyhyYXRpb3MsIGN1cnZlcywgb3V0PSJyb2J1c3RuZXNzLnBuZyIpOgogICAgZmlnLCBheCA9IHBsdC5zdWJwbG90cyhmaWdzaXplPSg3LjIsIDQuNCksIGNvbnN0cmFpbmVkX2xheW91dD1UcnVlKQogICAgc3R5bGVzID0geyLlrZDpm4bliKDpmaQiOiAoIi0iLCAibyIpLCAi5bGe5oCn6YeN5o6SIjogKCItIiwgInMiKSwgIuaPkuWFpeeogOmHiiI6ICgiLSIsICJeIil9CiAgICBmb3IgbmFtZSwgdmFscyBpbiBjdXJ2ZXMuaXRlbXMoKToKICAgICAgICBscywgbWsgPSBzdHlsZXNbbmFtZV0KICAgICAgICBheC5wbG90KFtyICogMTAwIGZvciByIGluIHJhdGlvc10sIHZhbHMsIGxzLCBtYXJrZXI9bWssCiAgICAgICAgICAgICAgICBsaW5ld2lkdGg9MS44LCBtYXJrZXJzaXplPTUsIGxhYmVsPW5hbWUpCiAgICBheC5heGhsaW5lKFRfREVURUNULCBjb2xvcj0iI0IwM0EyRSIsIGxpbmVzdHlsZT0iLS0iLCBsaW5ld2lkdGg9MS4yLAogICAgICAgICAgICAgICBsYWJlbD0i5qOA5rWL6ZiI5YC8IFQ9MC43NSIpCiAgICBheC5zZXRfeGxhYmVsKCLmlLvlh7vlvLrluqYgKCUpIikKICAgIGF4LnNldF95bGFiZWwoIuawtOWNsOajgOa1i+eOhyDPhCIpCiAgICBheC5zZXRfdGl0bGUoIkNCIOWTiOW4jOWIhue7hOawtOWNsOWcqOS4ieexu+aUu+WHu+S4i+eahOmygeajkuaAp+absue6vyIpCiAgICBheC5zZXRfeWxpbSgwLjMsIDEuMDIpCiAgICBheC5ncmlkKGFscGhhPTAuMjUsIGxpbmVzdHlsZT0iOiIpCiAgICBheC5sZWdlbmQobG9jPSJsb3dlciBsZWZ0IikKICAgIGZpZy5zYXZlZmlnKG91dCwgZHBpPTMwMCkKICAgIHBsdC5jbG9zZShmaWcpCgoKZGVmIG1haW4oKToKICAgIGxvZyA9IFtdCiAgICBsb2cuYXBwZW5kKGYi5pWw5o2u6ZuG5Yqg6L29IikKICAgIGRmID0gbG9hZF9hZHVsdCgiYWR1bHQuY3N2IikKICAgIGxvZy5hcHBlbmQoZiLmlbDmja7pm4bop4TmqKE6IHtsZW4oZGYpfSDmnaHvvIzlrZfmrrU6IHtsaXN0KGRmLmNvbHVtbnMpfSIpCiAgICBsb2cuYXBwZW5kKGRmLmhlYWQoKS50b19zdHJpbmcoKSkKCiAgICB3bV9pbnQgPSAweEIxOUI0QTZDM0Q3RTJGMDEKICAgIHdtX2JpdHMgPSBbKHdtX2ludCA+PiAoNjMgLSBpKSkgJiAxIGZvciBpIGluIHJhbmdlKDY0KV0KCiAgICAjIOW1jOWFpQogICAgZGZfbWFya2VkLCBtb2RpZmllZCA9IGVtYmVkX3dhdGVybWFyayhkZiwgS0VZLCB3bV9iaXRzLCBnYW1tYT1HQU1NQSkKICAgIHJhdGlvX21vZCA9IGxlbihtb2RpZmllZCkgLyBsZW4oZGYpCiAgICBsb2cuYXBwZW5kKGYi6KKr5L+u5pS55YWD57uE5pWwOiB7bGVuKG1vZGlmaWVkKX0gLyB7bGVuKGRmKX0gPSB7cmF0aW9fbW9kOi40Zn0iKQogICAgYXR0cl9jb3VudCA9IHBkLlNlcmllcyhbbVsxXSBmb3IgbSBpbiBtb2RpZmllZF0pLnZhbHVlX2NvdW50cygpLnRvX2RpY3QoKQogICAgbG9nLmFwcGVuZChmIuWQhOWxnuaAp+iiq+S/ruaUueasoeaVsDoge2F0dHJfY291bnR9IikKICAgIGRlbHRhID0gcGQuU2VyaWVzKFttWzNdIC0gbVsyXSBmb3IgbSBpbiBtb2RpZmllZF0pCiAgICBsb2cuYXBwZW5kKGYi5pWw5YC85pS55Yqo5bmF5bqmOiB8zpR8IOWdh+WAvCA9IHtkZWx0YS5hYnMoKS5tZWFuKCk6LjRmfSwg5pyA5aSnID0ge2RlbHRhLmFicygpLm1heCgpfSIpCgogICAgIyDoh6rpqozor4EKICAgIHRhdSwgbSwgbW0gPSBleHRyYWN0X3dhdGVybWFyayhkZl9tYXJrZWQsIEtFWSwgd21fYml0cywgZ2FtbWE9R0FNTUEpCiAgICBsb2cuYXBwZW5kKGYi6Ieq6aqM6K+B5Yy56YWN546HIM+EID0ge3RhdTouNGZ9ICAobWF0Y2g9e219LCBtaXNtYXRjaD17bW19KSIpCgogICAgIyDotJ/moLfmnKzlr7nnhafvvJrml6Dlr4bpkqXmj5Dlj5YKICAgIHRhdV93cm9uZywgXywgXyA9IGV4dHJhY3Rfd2F0ZXJtYXJrKGRmX21hcmtlZCwgIldyb25nS2V5Iiwgd21fYml0cywgZ2FtbWE9R0FNTUEpCiAgICBsb2cuYXBwZW5kKGYi6ZSZ6K+v5a+G6ZKl5o+Q5Y+WIM+EID0ge3RhdV93cm9uZzouNGZ9IikKCiAgICAjIOaVsOaNruaViOeUqAogICAgdXRpbCA9IHV0aWxpdHlfZXZhbChkZiwgZGZfbWFya2VkKQogICAgbG9nLmFwcGVuZCgi5pWw5o2u5pWI55So6K+E5LywOiIpCiAgICBmb3IgciBpbiB1dGlsOgogICAgICAgIGxvZy5hcHBlbmQoZiIgIHtyWydhdHRyJ106PDE0feWdh+WAvOWPmOWMliB7clsnbWVhbl9wY3QnXTorLjZmfSUgICAiCiAgICAgICAgICAgICAgICAgICBmIuagh+WHhuW3ruWPmOWMliB7clsnc3RkX3BjdCddOisuNmZ9JSAgICIKICAgICAgICAgICAgICAgICAgIGYiY29ycih7clsnY29ycl9wYWlyJ119KSB7clsnY29ycl9iZWZvcmUnXTouNmZ94oaSe3JbJ2NvcnJfYWZ0ZXInXTouNmZ9ICIKICAgICAgICAgICAgICAgICAgIGYiKM6UPXtyWydjb3JyX2RlbHRhJ106Ky4yZX0pIikKCiAgICAjIOS4ieexu+aUu+WHuwogICAgcmF0aW9zID0gWzAuMTAsIDAuMjAsIDAuMzAsIDAuNDAsIDAuNTAsIDAuNjAsIDAuNzBdCiAgICBjdXJ2ZXMgPSB7IuWtkOmbhuWIoOmZpCI6IFtdLCAi5bGe5oCn6YeN5o6SIjogW10sICLmj5LlhaXnqIDph4oiOiBbXX0KICAgIGRldGFpbCA9IHsi5a2Q6ZuG5Yig6ZmkIjogW10sICLlsZ7mgKfph43mjpIiOiBbXSwgIuaPkuWFpeeogOmHiiI6IFtdfQoKICAgIGZvciByIGluIHJhdGlvczoKICAgICAgICBkID0gYXR0YWNrX3N1YnNldF9kZWxldGUoZGZfbWFya2VkLCByKQogICAgICAgIHQsIG1tXywgbW1tXyA9IGV4dHJhY3Rfd2F0ZXJtYXJrKGQsIEtFWSwgd21fYml0cywgZ2FtbWE9R0FNTUEpCiAgICAgICAgY3VydmVzWyLlrZDpm4bliKDpmaQiXS5hcHBlbmQodCkKICAgICAgICBkZXRhaWxbIuWtkOmbhuWIoOmZpCJdLmFwcGVuZCh7InJhdGlvIjogciwgIm4iOiBsZW4oZCksICJ0YXUiOiB0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJtYXRjaCI6IG1tXywgIm1pc21hdGNoIjogbW1tX30pCgogICAgZCA9IGF0dGFja19hdHRyX3Jlc29ydChkZl9tYXJrZWQpCiAgICB0LCBtbV8sIG1tbV8gPSBleHRyYWN0X3dhdGVybWFyayhkLCBLRVksIHdtX2JpdHMsIGdhbW1hPUdBTU1BKQogICAgZm9yIHIgaW4gcmF0aW9zOgogICAgICAgIGN1cnZlc1si5bGe5oCn6YeN5o6SIl0uYXBwZW5kKHQpCiAgICAgICAgZGV0YWlsWyLlsZ7mgKfph43mjpIiXS5hcHBlbmQoeyJyYXRpbyI6IHIsICJuIjogbGVuKGQpLCAidGF1IjogdCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibWF0Y2giOiBtbV8sICJtaXNtYXRjaCI6IG1tbV99KQoKICAgIGZvciByIGluIHJhdGlvczoKICAgICAgICBkID0gYXR0YWNrX2luc2VydChkZl9tYXJrZWQsIHIpCiAgICAgICAgdCwgbW1fLCBtbW1fID0gZXh0cmFjdF93YXRlcm1hcmsoZCwgS0VZLCB3bV9iaXRzLCBnYW1tYT1HQU1NQSkKICAgICAgICBjdXJ2ZXNbIuaPkuWFpeeogOmHiiJdLmFwcGVuZCh0KQogICAgICAgIGRldGFpbFsi5o+S5YWl56iA6YeKIl0uYXBwZW5kKHsicmF0aW8iOiByLCAibiI6IGxlbihkKSwgInRhdSI6IHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIm1hdGNoIjogbW1fLCAibWlzbWF0Y2giOiBtbW1ffSkKCiAgICBsb2cuYXBwZW5kKCLkuInnsbvmlLvlh7vmo4DmtYvnu5Pmnpw6IikKICAgIGZvciBuYW1lLCB2YWxzIGluIGN1cnZlcy5pdGVtcygpOgogICAgICAgIGxvZy5hcHBlbmQoZiIgIHtuYW1lfTogIiArICIsICIuam9pbihmIntyKjEwMDouMGZ9JeKGknt2Oi40Zn0iIGZvciByLCB2IGluIHppcChyYXRpb3MsIHZhbHMpKSkKCiAgICAjIOWAmemAieWFg+e7hOinhOaooe+8iOeUqOS6juino+mHiue7n+iuoeazouWKqO+8iQogICAgTiA9IGludCgxIC8gR0FNTUEpCiAgICBuX2NhbmQgPSBzdW0oMSBmb3IgaSBpbiByYW5nZSgxLCBsZW4oZGYpICsgMSkKICAgICAgICAgICAgICAgICBpZiBpbnQoaGFzaGxpYi5zaGEyNTYoKHN0cihpKSArIEtFWSkuZW5jb2RlKCkpLmhleGRpZ2VzdCgpLCAxNikgJSBOID09IDApCiAgICBsb2cuYXBwZW5kKGYi5YCZ6YCJ5YWD57uE5pWw77yIzrM9MC4z77yJOiB7bl9jYW5kfSIpCgogICAgcGxvdF91dGlsaXR5KGRmLCBkZl9tYXJrZWQpCiAgICBwbG90X3JvYnVzdG5lc3MocmF0aW9zLCBjdXJ2ZXMpCgogICAgcmVzdWx0ID0gewogICAgICAgICJuX3Jvd3MiOiBsZW4oZGYpLAogICAgICAgICJuX21vZGlmaWVkIjogbGVuKG1vZGlmaWVkKSwKICAgICAgICAicmF0aW9fbW9kaWZpZWQiOiByYXRpb19tb2QsCiAgICAgICAgImF0dHJfY291bnQiOiBhdHRyX2NvdW50LAogICAgICAgICJ0YXVfc2VsZiI6IHRhdSwgIm1hdGNoIjogbSwgIm1pc21hdGNoIjogbW0sCiAgICAgICAgInRhdV93cm9uZ19rZXkiOiB0YXVfd3JvbmcsCiAgICAgICAgIm5fY2FuZGlkYXRlIjogbl9jYW5kLAogICAgICAgICJ1dGlsaXR5IjogdXRpbCwKICAgICAgICAicmF0aW9zIjogcmF0aW9zLAogICAgICAgICJjdXJ2ZXMiOiBjdXJ2ZXMsCiAgICAgICAgImRldGFpbCI6IGRldGFpbCwKICAgIH0KICAgIHdpdGggb3BlbigicmVzdWx0cy5qc29uIiwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGpzb24uZHVtcChyZXN1bHQsIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCiAgICB3aXRoIG9wZW4oIui/kOihjOi+k+WHui50eHQiLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgZi53cml0ZSgiXG4iLmpvaW4obG9nKSkKICAgIHByaW50KCJcbiIuam9pbihsb2cpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+"""CB 哈希分组水印：嵌入、提取、三类攻击、数据效用评估与可视化。
+
+对应《实验2 数据库水印与所有权追踪》指导书第四章与第五章。
+运行方式：python watermark.py
+输出：控制台日志、results.json、鲁棒性曲线 robustness.png、效用对比 utility_compare.png
+"""
+
+import hashlib
+import json
+import os
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+# ---------- 中文字体（Windows） ----------
+plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
+plt.rcParams["axes.unicode_minus"] = False
+
+KEY = "BigDataSecurity-2026-ExpB"
+GAMMA = 0.3
+T_DETECT = 0.75
+EMBED_ATTRS = ("age", "fnlwgt", "capital-gain")
+
+
+# ---------- 步骤一：数据加载与预处理 ----------
+def load_adult(path="adult.csv"):
+    """读取预处理后的 adult.csv，补自增主键 id。"""
+    df = pd.read_csv(path, header=None, skipinitialspace=True)
+    df.columns = ["pk", "age", "workclass", "fnlwgt", "education",
+                  "capital-gain", "income"]
+    df = df.dropna().reset_index(drop=True)
+    df["id"] = np.arange(1, len(df) + 1)
+    df = df.drop(columns=["pk"])
+    return df
+
+
+# ---------- 步骤二：水印嵌入 ----------
+def embed_watermark(df, key, wm_bits, gamma=0.3, embed_attrs=EMBED_ATTRS):
+    """在 df 上嵌入水印，返回（含水印数据集, 被修改元组列表）。
+
+    与提取侧的约定：候选元组的 LSB 一律被置为该元组对应的水印位 wm[i]，
+    提取时直接比较 LSB 与 wm[i] 即可判定匹配。若只做"翻转 LSB"而不看目标值，
+    提取端的比较关系会与嵌入端错位，自验证匹配率会退化到 0.5 附近。
+    """
+    df_marked = df.copy()
+    L = len(wm_bits)
+    N = int(1 / gamma)                       # 模数 N = 1/γ
+    modified = []
+
+    for idx, row in df_marked.iterrows():
+        pk = str(int(row["id"]))
+        h = int(hashlib.sha256((pk + key).encode()).hexdigest(), 16)
+        if h % N != 0:                       # 非候选元组，跳过
+            continue
+        mark = h & 1                         # 标记位（用于区分同一水印位的多条元组）
+        i = (h >> 1) % L                     # 对应的水印位索引
+        target = wm_bits[i] ^ mark           # 标记位参与翻转，等效于 wm[i] 的随机化版本
+        # 属性下标不能用 h % len，因为候选元组满足 h % N == 0，N 恰为属性个数时会被锁死
+        attr = embed_attrs[(h >> 2) % len(embed_attrs)]
+        old_val = int(row[attr])
+        if (old_val & 1) != target:          # 只在 LSB 与目标不一致时改动 ±1
+            new_val = old_val + 1 if (old_val & 1) == 0 else old_val - 1
+            df_marked.at[idx, attr] = new_val
+            modified.append((idx, attr, old_val, new_val))
+
+    return df_marked, modified
+
+
+# ---------- 步骤三：水印提取与验证 ----------
+def extract_watermark(df_suspect, key, wm_bits, gamma=0.3, embed_attrs=EMBED_ATTRS):
+    """从可疑数据集中提取水印，返回（匹配率 τ, 匹配数, 不匹配数）。"""
+    L = len(wm_bits)
+    N = int(1 / gamma)
+    match = mismatch = 0
+
+    for _, row in df_suspect.iterrows():
+        pk = str(int(row["id"]))
+        h = int(hashlib.sha256((pk + key).encode()).hexdigest(), 16)
+        if h % N != 0:                       # 非候选元组，不参与比对
+            continue
+        mark = h & 1
+        i = (h >> 1) % L
+        target = wm_bits[i] ^ mark
+        attr = embed_attrs[(h >> 2) % len(embed_attrs)]
+        if (int(row[attr]) & 1) == target:
+            match += 1
+        else:
+            mismatch += 1
+
+    total = match + mismatch
+    return (match / total if total else 0.0), match, mismatch
+
+
+# ---------- 三类攻击 ----------
+def attack_subset_delete(df, ratio, seed=42):
+    rng = np.random.RandomState(seed)
+    drop_idx = rng.choice(df.index, size=int(len(df) * ratio), replace=False)
+    return df.drop(index=drop_idx).reset_index(drop=True)
+
+
+def attack_attr_resort(df, seed=42):
+    rng = np.random.RandomState(seed)
+    cols = [c for c in df.columns if c != "id"]
+    rng.shuffle(cols)
+    return df[["id"] + cols].sample(frac=1, random_state=seed).reset_index(drop=True)
+
+
+def attack_insert(df, ratio, seed=42):
+    rng = np.random.RandomState(seed)
+    n = int(len(df) * ratio)
+    max_id = int(df["id"].max())
+    rows = [{
+        "id": max_id + 1 + i,
+        "age": rng.randint(17, 90),
+        "workclass": "Private",
+        "fnlwgt": rng.randint(10000, 500000),
+        "education": "HS-grad",
+        "capital-gain": rng.choice([0, 2174, 5178, 7688]),
+        "income": "<=50K",
+    } for i in range(n)]
+    return pd.concat([df, pd.DataFrame(rows)], ignore_index=True)
+
+
+# ---------- 步骤四：数据效用评估 ----------
+PAIRS = {
+    "age": ("age", "fnlwgt"),
+    "fnlwgt": ("fnlwgt", "capital-gain"),
+    "capital-gain": ("capital-gain", "age"),
+}
+
+
+def utility_eval(df_orig, df_marked, attrs=EMBED_ATTRS):
+    """均值、标准差按属性统计；相关系数取一个包含该属性的属性对。"""
+    rows = []
+    for a in attrs:
+        m1, m2 = df_orig[a].mean(), df_marked[a].mean()
+        s1, s2 = df_orig[a].std(), df_marked[a].std()
+        x, y = PAIRS[a]
+        c1 = df_orig[x].corr(df_orig[y])
+        c2 = df_marked[x].corr(df_marked[y])
+        rows.append({
+            "attr": a,
+            "mean_pct": (m2 - m1) / m1 * 100,
+            "std_pct": (s2 - s1) / s1 * 100,
+            "corr_pair": f"{x}-{y}",
+            "corr_before": c1,
+            "corr_after": c2,
+            "corr_delta": c2 - c1,
+        })
+    return rows
+
+
+# ---------- 步骤五：可视化 ----------
+def plot_utility(df, df_marked, out="utility_compare.png"):
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), constrained_layout=True)
+    axes[0].hist(df["age"], bins=40, alpha=0.6, label="原始数据", color="#5B8DB8")
+    axes[0].hist(df_marked["age"], bins=40, alpha=0.6, label="含水印数据", color="#D4A030")
+    axes[0].set_xlabel("age")
+    axes[0].set_ylabel("频次")
+    axes[0].set_title("age 分布对比")
+    axes[0].legend()
+
+    axes[1].scatter(df["age"][:3000], df["fnlwgt"][:3000],
+                    s=4, alpha=0.4, label="原始", color="#5B8DB8")
+    axes[1].scatter(df_marked["age"][:3000], df_marked["fnlwgt"][:3000],
+                    s=4, alpha=0.4, label="含水印", color="#D4A030")
+    axes[1].set_xlabel("age")
+    axes[1].set_ylabel("fnlwgt")
+    axes[1].set_title("age × fnlwgt 散点对比")
+    axes[1].legend()
+
+    fig.savefig(out, dpi=300)
+    plt.close(fig)
+
+
+def plot_robustness(ratios, curves, out="robustness.png"):
+    fig, ax = plt.subplots(figsize=(7.2, 4.4), constrained_layout=True)
+    styles = {"子集删除": ("-", "o"), "属性重排": ("-", "s"), "插入稀释": ("-", "^")}
+    for name, vals in curves.items():
+        ls, mk = styles[name]
+        ax.plot([r * 100 for r in ratios], vals, ls, marker=mk,
+                linewidth=1.8, markersize=5, label=name)
+    ax.axhline(T_DETECT, color="#B03A2E", linestyle="--", linewidth=1.2,
+               label="检测阈值 T=0.75")
+    ax.set_xlabel("攻击强度 (%)")
+    ax.set_ylabel("水印检测率 τ")
+    ax.set_title("CB 哈希分组水印在三类攻击下的鲁棒性曲线")
+    ax.set_ylim(0.3, 1.02)
+    ax.grid(alpha=0.25, linestyle=":")
+    ax.legend(loc="lower left")
+    fig.savefig(out, dpi=300)
+    plt.close(fig)
+
+
+def main():
+    log = []
+    log.append(f"数据集加载")
+    df = load_adult("adult.csv")
+    log.append(f"数据集规模: {len(df)} 条，字段: {list(df.columns)}")
+    log.append(df.head().to_string())
+
+    wm_int = 0xB19B4A6C3D7E2F01
+    wm_bits = [(wm_int >> (63 - i)) & 1 for i in range(64)]
+
+    # 嵌入
+    df_marked, modified = embed_watermark(df, KEY, wm_bits, gamma=GAMMA)
+    ratio_mod = len(modified) / len(df)
+    log.append(f"被修改元组数: {len(modified)} / {len(df)} = {ratio_mod:.4f}")
+    attr_count = pd.Series([m[1] for m in modified]).value_counts().to_dict()
+    log.append(f"各属性被修改次数: {attr_count}")
+    delta = pd.Series([m[3] - m[2] for m in modified])
+    log.append(f"数值改动幅度: |Δ| 均值 = {delta.abs().mean():.4f}, 最大 = {delta.abs().max()}")
+
+    # 自验证
+    tau, m, mm = extract_watermark(df_marked, KEY, wm_bits, gamma=GAMMA)
+    log.append(f"自验证匹配率 τ = {tau:.4f}  (match={m}, mismatch={mm})")
+
+    # 负样本对照：无密钥提取
+    tau_wrong, _, _ = extract_watermark(df_marked, "WrongKey", wm_bits, gamma=GAMMA)
+    log.append(f"错误密钥提取 τ = {tau_wrong:.4f}")
+
+    # 数据效用
+    util = utility_eval(df, df_marked)
+    log.append("数据效用评估:")
+    for r in util:
+        log.append(f"  {r['attr']:<14}均值变化 {r['mean_pct']:+.6f}%   "
+                   f"标准差变化 {r['std_pct']:+.6f}%   "
+                   f"corr({r['corr_pair']}) {r['corr_before']:.6f}→{r['corr_after']:.6f} "
+                   f"(Δ={r['corr_delta']:+.2e})")
+
+    # 三类攻击
+    ratios = [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70]
+    curves = {"子集删除": [], "属性重排": [], "插入稀释": []}
+    detail = {"子集删除": [], "属性重排": [], "插入稀释": []}
+
+    for r in ratios:
+        d = attack_subset_delete(df_marked, r)
+        t, mm_, mmm_ = extract_watermark(d, KEY, wm_bits, gamma=GAMMA)
+        curves["子集删除"].append(t)
+        detail["子集删除"].append({"ratio": r, "n": len(d), "tau": t,
+                                   "match": mm_, "mismatch": mmm_})
+
+    d = attack_attr_resort(df_marked)
+    t, mm_, mmm_ = extract_watermark(d, KEY, wm_bits, gamma=GAMMA)
+    for r in ratios:
+        curves["属性重排"].append(t)
+        detail["属性重排"].append({"ratio": r, "n": len(d), "tau": t,
+                                   "match": mm_, "mismatch": mmm_})
+
+    for r in ratios:
+        d = attack_insert(df_marked, r)
+        t, mm_, mmm_ = extract_watermark(d, KEY, wm_bits, gamma=GAMMA)
+        curves["插入稀释"].append(t)
+        detail["插入稀释"].append({"ratio": r, "n": len(d), "tau": t,
+                                   "match": mm_, "mismatch": mmm_})
+
+    log.append("三类攻击检测结果:")
+    for name, vals in curves.items():
+        log.append(f"  {name}: " + ", ".join(f"{r*100:.0f}%→{v:.4f}" for r, v in zip(ratios, vals)))
+
+    # 候选元组规模（用于解释统计波动）
+    N = int(1 / GAMMA)
+    n_cand = sum(1 for i in range(1, len(df) + 1)
+                 if int(hashlib.sha256((str(i) + KEY).encode()).hexdigest(), 16) % N == 0)
+    log.append(f"候选元组数（γ=0.3）: {n_cand}")
+
+    plot_utility(df, df_marked)
+    plot_robustness(ratios, curves)
+
+    result = {
+        "n_rows": len(df),
+        "n_modified": len(modified),
+        "ratio_modified": ratio_mod,
+        "attr_count": attr_count,
+        "tau_self": tau, "match": m, "mismatch": mm,
+        "tau_wrong_key": tau_wrong,
+        "n_candidate": n_cand,
+        "utility": util,
+        "ratios": ratios,
+        "curves": curves,
+        "detail": detail,
+    }
+    with open("results.json", "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+    with open("运行输出.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(log))
+    print("\n".join(log))
+
+
+if __name__ == "__main__":
+    main()

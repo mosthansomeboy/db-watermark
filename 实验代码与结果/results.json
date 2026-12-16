@@ -1,1 +1,237 @@
-ew0KICAibl9yb3dzIjogMzA3MjUsDQogICJuX21vZGlmaWVkIjogNTAzNiwNCiAgInJhdGlvX21vZGlmaWVkIjogMC4xNjM5MDU2MTQzMjA1ODU4NCwNCiAgImF0dHJfY291bnQiOiB7DQogICAgImFnZSI6IDI1MTQsDQogICAgImZubHdndCI6IDEyNzMsDQogICAgImNhcGl0YWwtZ2FpbiI6IDEyNDkNCiAgfSwNCiAgInRhdV9zZWxmIjogMS4wLA0KICAibWF0Y2giOiAxMDE3NywNCiAgIm1pc21hdGNoIjogMCwNCiAgInRhdV93cm9uZ19rZXkiOiAwLjUxNTExNTkzNzc3NTE2ODcsDQogICJuX2NhbmRpZGF0ZSI6IDEwMTc3LA0KICAidXRpbGl0eSI6IFsNCiAgICB7DQogICAgICAiYXR0ciI6ICJhZ2UiLA0KICAgICAgIm1lYW5fcGN0IjogMC4wMDYyNjU1ODk4ODgzNTMxODIsDQogICAgICAic3RkX3BjdCI6IDAuMDQ0NjYxMjQ4NzA1MjU5MzIsDQogICAgICAiY29ycl9wYWlyIjogImFnZS1mbmx3Z3QiLA0KICAgICAgImNvcnJfYmVmb3JlIjogLTAuMDc2NjI3NTg2ODg4MzM4MSwNCiAgICAgICJjb3JyX2FmdGVyIjogLTAuMDc2NTYzMTA1NjkzNzE1NDcsDQogICAgICAiY29ycl9kZWx0YSI6IDYuNDQ4MTE5NDYyMjYyODY5ZS0wNQ0KICAgIH0sDQogICAgew0KICAgICAgImF0dHIiOiAiZm5sd2d0IiwNCiAgICAgICJtZWFuX3BjdCI6IDguNDAwMTA5MjY5NzY2MzYyZS0wNywNCiAgICAgICJzdGRfcGN0IjogMi43NzExMjQ5NzcyNTQ4NzdlLTA3LA0KICAgICAgImNvcnJfcGFpciI6ICJmbmx3Z3QtY2FwaXRhbC1nYWluIiwNCiAgICAgICJjb3JyX2JlZm9yZSI6IC0wLjAwMDIwMDQ3MTgxMzY2MjYzMjUyLA0KICAgICAgImNvcnJfYWZ0ZXIiOiAtMC4wMDAyMDA2MDUzNjkxNTY5NDU4LA0KICAgICAgImNvcnJfZGVsdGEiOiAtMS4zMzU1NTQ5NDMxMzI4ODI2ZS0wNw0KICAgIH0sDQogICAgew0KICAgICAgImF0dHIiOiAiY2FwaXRhbC1nYWluIiwNCiAgICAgICJtZWFuX3BjdCI6IDAuMDAzNDY0Mjg2ODA4NTY4NDE5MywNCiAgICAgICJzdGRfcGN0IjogLTguNTI3NTkwOTg0OTQ1NjA4ZS0wNSwNCiAgICAgICJjb3JyX3BhaXIiOiAiY2FwaXRhbC1nYWluLWFnZSIsDQogICAgICAiY29ycl9iZWZvcmUiOiAwLjA4MDQxOTgyMjYyNTA0NTM1LA0KICAgICAgImNvcnJfYWZ0ZXIiOiAwLjA4MDQ3OTUwMzA2MTg3ODMzLA0KICAgICAgImNvcnJfZGVsdGEiOiA1Ljk2ODA0MzY4MzI5Nzg5N2UtMDUNCiAgICB9DQogIF0sDQogICJyYXRpb3MiOiBbDQogICAgMC4xLA0KICAgIDAuMiwNCiAgICAwLjMsDQogICAgMC40LA0KICAgIDAuNSwNCiAgICAwLjYsDQogICAgMC43DQogIF0sDQogICJjdXJ2ZXMiOiB7DQogICAgIuWtkOmbhuWIoOmZpCI6IFsNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMA0KICAgIF0sDQogICAgIuWxnuaAp+mHjeaOkiI6IFsNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMCwNCiAgICAgIDEuMA0KICAgIF0sDQogICAgIuaPkuWFpeeogOmHiiI6IFsNCiAgICAgIDAuOTU1NDYyMzM0ODgwMzk5OSwNCiAgICAgIDAuOTE4MjAwNDA4OTk3OTU1LA0KICAgICAgMC44ODUyMDAwMzAyNTAzMjE1LA0KICAgICAgMC44NTg3ODgwMDY0NjAyMjA1LA0KICAgICAgMC44MzU0NTA0OTc2NDI3NDQ5LA0KICAgICAgMC44MTU1NDc2NTk4ODcyODI1LA0KICAgICAgMC43OTY3NjQzNTAyNzkyMzMxDQogICAgXQ0KICB9LA0KICAiZGV0YWlsIjogew0KICAgICLlrZDpm4bliKDpmaQiOiBbDQogICAgICB7DQogICAgICAgICJyYXRpbyI6IDAuMSwNCiAgICAgICAgIm4iOiAyNzY1MywNCiAgICAgICAgInRhdSI6IDEuMCwNCiAgICAgICAgIm1hdGNoIjogOTIwOCwNCiAgICAgICAgIm1pc21hdGNoIjogMA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC4yLA0KICAgICAgICAibiI6IDI0NTgwLA0KICAgICAgICAidGF1IjogMS4wLA0KICAgICAgICAibWF0Y2giOiA4MTY1LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjMsDQogICAgICAgICJuIjogMjE1MDgsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDcxMTEsDQogICAgICAgICJtaXNtYXRjaCI6IDANCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJyYXRpbyI6IDAuNCwNCiAgICAgICAgIm4iOiAxODQzNSwNCiAgICAgICAgInRhdSI6IDEuMCwNCiAgICAgICAgIm1hdGNoIjogNjA5MywNCiAgICAgICAgIm1pc21hdGNoIjogMA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC41LA0KICAgICAgICAibiI6IDE1MzYzLA0KICAgICAgICAidGF1IjogMS4wLA0KICAgICAgICAibWF0Y2giOiA1MDM5LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjYsDQogICAgICAgICJuIjogMTIyOTAsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDQwNDYsDQogICAgICAgICJtaXNtYXRjaCI6IDANCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJyYXRpbyI6IDAuNywNCiAgICAgICAgIm4iOiA5MjE4LA0KICAgICAgICAidGF1IjogMS4wLA0KICAgICAgICAibWF0Y2giOiAzMDM5LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9DQogICAgXSwNCiAgICAi5bGe5oCn6YeN5o6SIjogWw0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjEsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjIsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjMsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjQsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjUsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjYsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjcsDQogICAgICAgICJuIjogMzA3MjUsDQogICAgICAgICJ0YXUiOiAxLjAsDQogICAgICAgICJtYXRjaCI6IDEwMTc3LA0KICAgICAgICAibWlzbWF0Y2giOiAwDQogICAgICB9DQogICAgXSwNCiAgICAi5o+S5YWl56iA6YeKIjogWw0KICAgICAgew0KICAgICAgICAicmF0aW8iOiAwLjEsDQogICAgICAgICJuIjogMzM3OTcsDQogICAgICAgICJ0YXUiOiAwLjk1NTQ2MjMzNDg4MDM5OTksDQogICAgICAgICJtYXRjaCI6IDEwNzA1LA0KICAgICAgICAibWlzbWF0Y2giOiA0OTkNCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJyYXRpbyI6IDAuMiwNCiAgICAgICAgIm4iOiAzNjg3MCwNCiAgICAgICAgInRhdSI6IDAuOTE4MjAwNDA4OTk3OTU1LA0KICAgICAgICAibWF0Y2giOiAxMTIyNSwNCiAgICAgICAgIm1pc21hdGNoIjogMTAwMA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC4zLA0KICAgICAgICAibiI6IDM5OTQyLA0KICAgICAgICAidGF1IjogMC44ODUyMDAwMzAyNTAzMjE1LA0KICAgICAgICAibWF0Y2giOiAxMTcwNSwNCiAgICAgICAgIm1pc21hdGNoIjogMTUxOA0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC40LA0KICAgICAgICAibiI6IDQzMDE1LA0KICAgICAgICAidGF1IjogMC44NTg3ODgwMDY0NjAyMjA1LA0KICAgICAgICAibWF0Y2giOiAxMjIzMCwNCiAgICAgICAgIm1pc21hdGNoIjogMjAxMQ0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC41LA0KICAgICAgICAibiI6IDQ2MDg3LA0KICAgICAgICAidGF1IjogMC44MzU0NTA0OTc2NDI3NDQ5LA0KICAgICAgICAibWF0Y2giOiAxMjc1OSwNCiAgICAgICAgIm1pc21hdGNoIjogMjUxMw0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC42LA0KICAgICAgICAibiI6IDQ5MTYwLA0KICAgICAgICAidGF1IjogMC44MTU1NDc2NTk4ODcyODI1LA0KICAgICAgICAibWF0Y2giOiAxMzMxMywNCiAgICAgICAgIm1pc21hdGNoIjogMzAxMQ0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInJhdGlvIjogMC43LA0KICAgICAgICAibiI6IDUyMjMyLA0KICAgICAgICAidGF1IjogMC43OTY3NjQzNTAyNzkyMzMxLA0KICAgICAgICAibWF0Y2giOiAxMzgzOSwNCiAgICAgICAgIm1pc21hdGNoIjogMzUzMA0KICAgICAgfQ0KICAgIF0NCiAgfQ0KfQ==
+{
+  "n_rows": 30725,
+  "n_modified": 5036,
+  "ratio_modified": 0.16390561432058584,
+  "attr_count": {
+    "age": 2514,
+    "fnlwgt": 1273,
+    "capital-gain": 1249
+  },
+  "tau_self": 1.0,
+  "match": 10177,
+  "mismatch": 0,
+  "tau_wrong_key": 0.5151159377751687,
+  "n_candidate": 10177,
+  "utility": [
+    {
+      "attr": "age",
+      "mean_pct": 0.006265589888353182,
+      "std_pct": 0.04466124870525932,
+      "corr_pair": "age-fnlwgt",
+      "corr_before": -0.0766275868883381,
+      "corr_after": -0.07656310569371547,
+      "corr_delta": 6.448119462262869e-05
+    },
+    {
+      "attr": "fnlwgt",
+      "mean_pct": 8.400109269766362e-07,
+      "std_pct": 2.771124977254877e-07,
+      "corr_pair": "fnlwgt-capital-gain",
+      "corr_before": -0.00020047181366263252,
+      "corr_after": -0.0002006053691569458,
+      "corr_delta": -1.3355549431328826e-07
+    },
+    {
+      "attr": "capital-gain",
+      "mean_pct": 0.0034642868085684193,
+      "std_pct": -8.527590984945608e-05,
+      "corr_pair": "capital-gain-age",
+      "corr_before": 0.08041982262504535,
+      "corr_after": 0.08047950306187833,
+      "corr_delta": 5.968043683297897e-05
+    }
+  ],
+  "ratios": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "curves": {
+    "子集删除": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "属性重排": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "插入稀释": [
+      0.9554623348803999,
+      0.918200408997955,
+      0.8852000302503215,
+      0.8587880064602205,
+      0.8354504976427449,
+      0.8155476598872825,
+      0.7967643502792331
+    ]
+  },
+  "detail": {
+    "子集删除": [
+      {
+        "ratio": 0.1,
+        "n": 27653,
+        "tau": 1.0,
+        "match": 9208,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.2,
+        "n": 24580,
+        "tau": 1.0,
+        "match": 8165,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.3,
+        "n": 21508,
+        "tau": 1.0,
+        "match": 7111,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.4,
+        "n": 18435,
+        "tau": 1.0,
+        "match": 6093,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.5,
+        "n": 15363,
+        "tau": 1.0,
+        "match": 5039,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.6,
+        "n": 12290,
+        "tau": 1.0,
+        "match": 4046,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.7,
+        "n": 9218,
+        "tau": 1.0,
+        "match": 3039,
+        "mismatch": 0
+      }
+    ],
+    "属性重排": [
+      {
+        "ratio": 0.1,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.2,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.3,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.4,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.5,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.6,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      },
+      {
+        "ratio": 0.7,
+        "n": 30725,
+        "tau": 1.0,
+        "match": 10177,
+        "mismatch": 0
+      }
+    ],
+    "插入稀释": [
+      {
+        "ratio": 0.1,
+        "n": 33797,
+        "tau": 0.9554623348803999,
+        "match": 10705,
+        "mismatch": 499
+      },
+      {
+        "ratio": 0.2,
+        "n": 36870,
+        "tau": 0.918200408997955,
+        "match": 11225,
+        "mismatch": 1000
+      },
+      {
+        "ratio": 0.3,
+        "n": 39942,
+        "tau": 0.8852000302503215,
+        "match": 11705,
+        "mismatch": 1518
+      },
+      {
+        "ratio": 0.4,
+        "n": 43015,
+        "tau": 0.8587880064602205,
+        "match": 12230,
+        "mismatch": 2011
+      },
+      {
+        "ratio": 0.5,
+        "n": 46087,
+        "tau": 0.8354504976427449,
+        "match": 12759,
+        "mismatch": 2513
+      },
+      {
+        "ratio": 0.6,
+        "n": 49160,
+        "tau": 0.8155476598872825,
+        "match": 13313,
+        "mismatch": 3011
+      },
+      {
+        "ratio": 0.7,
+        "n": 52232,
+        "tau": 0.7967643502792331,
+        "match": 13839,
+        "mismatch": 3530
+      }
+    ]
+  }
+}

@@ -1,1 +1,46 @@
-IyDmlbDmja7lupPmsLTljbAgwrcg5YiG57uE5rC05Y2w5LiO5omA5pyJ5p2D6L+96LiqCgrjgIrlpKfmlbDmja7liIbmnpDkuI7lronlhajjgIvlrp7pqozkuozvvJrlnKjlhbPns7vlnovmlbDmja7kuIrltYzlhaXliIbnu4TmsLTljbDvvIzlubbmtYvor5XlroPlnKjkuInnsbvmlLvlh7vkuIvnmoTmo4Dlh7rnjofvvIznlKjkuo7mlbDmja7ms4TpnLLlkI7nmoTmiYDmnInmnYPkuL7or4HjgIIKCiMjIOWBmuS6huS7gOS5iAoKMS4gKirliIbnu4TltYzlhaUqKu+8muaMieS4u+mUruWTiOW4jOaKiuWFg+e7hOWIhuWIsOiLpeW5sue7hO+8jOavj+e7hOeUqOe7hOWGheWxnuaAp+WAvOeahOe7n+iuoeeJueW+geaJv+i9veawtOWNsOS9je+8jOmBv+WFjemAkOihjOaUueWKqOWNleadoeiusOW9leOAggoyLiAqKuajgOa1iyoq77ya5oyJ5ZCM5LiA5ZOI5biM6KeE5YiZ6YeN5p6E5YiG57uE77yM5q+U5a+55om/6L295L2N5LiO5Y6f5aeL5rC05Y2w55qE5Yy56YWN5bqm77yM5b6X5Yiw5qOA5Ye65YiG5pWw44CCCjMuICoq5pS75Ye75rWL6K+VKirvvJrpgJDmoaPliqDnoIHmlr3liqDkuInnsbvmlLvlh7vvvIzop4Llr5/mo4Dlh7rliIbmlbDpmo/mlLvlh7vlvLrluqbnmoTlj5jljJYKICAgLSDlrZDpm4bliKDpmaTvvIjmjInmr5TkvovliKDpmaTlhYPnu4TvvIkKICAgLSDlsZ7mgKfph43mjpLvvIjmiZPkubHliJcv6KGM6aG65bqP6ICM5LiN5pS55YC877yJCiAgIC0g5o+S5YWl56iA6YeK77yI5o665YWl5peg5YWz6K6w5b2V56iA6YeK5rC05Y2w5q+U5L6L77yJCjQuICoq5pWI55So5a+55q+UKirvvJrlr7nltYzlhaXmsLTljbDliY3lkI7nmoTmlbDmja7lgZrliIbnsbvku7vliqHlr7nmr5TvvIznoa7orqTmsLTljbDlr7nlj6/nlKjmgKfnmoTlvbHlk43jgIIKCumYiOWAvOWPliBUID0gMC43NeOAgue7k+iuuu+8muWxnuaAp+mHjeaOkuWHoOS5juS4jeaOieWIhu+8jOWtkOmbhuWIoOmZpOWcqOS4reS9juW8uuW6puS4i+S7jeWPr+ajgOWHuu+8jOaPkuWFpeeogOmHiuaYr+WUr+S4gOi3jOegtOmYiOWAvOeahOaUu+WHu+KAlOKAlOi/meS5n+aYr+aKpeWRiumHjOe7meWHuueahOawtOWNsOW8uuW6puS4iumZkOOAggoKIyMg55uu5b2VCgpgYGAK5a6e6aqM5Luj56CB5LiO57uT5p6cLwrilJzilIDilIAgd2F0ZXJtYXJrLnB5ICAgICAgICAgICMg5rC05Y2w5bWM5YWl5LiO5qOA5rWLCuKUnOKUgOKUgCBleHRyYV9zdGF0cy5weSAgICAgICAgIyDmlLvlh7vlvLrluqbmoaPkvY3kuI7nu5/orqEK4pSc4pSA4pSAIHByZXBhcmVfZGF0YS5weSAgICAgICAjIOaVsOaNrua4hea0l++8iFVDSSBBZHVsdO+8iQrilJzilIDilIAgYnVpbGRfcmVwb3J0LnB5ICAgICAgICMg5puy57q/5LiO6KGo5qC855Sf5oiQCuKUnOKUgOKUgCByZXN1bHRzLmpzb24gICAgICAgICAgIyDlkITmlLvlh7vlvLrluqbkuIvnmoTmo4Dlh7rliIbmlbAK4pSc4pSA4pSAIHJvYnVzdG5lc3MucG5nICAgICAgICAjIOmygeajkuaAp+absue6vwrilJzilIDilIAgdXRpbGl0eV9jb21wYXJlLnBuZyAgICMg5pWI55So5a+55q+UCuKUlOKUgOKUgCDmlbDmja7pm4ZfVUNJLyAgICAgICAgICAgIyBBZHVsdCDmlbDmja7pm4YK5a6e6aqMMl/mlbDmja7lupPmsLTljbDkuI7miYDmnInmnYPov73ouKpf5a6e6aqM5oql5ZGKLnBkZgpgYGAKCiMjIOi/kOihjAoKYGBgYmFzaApwaXAgaW5zdGFsbCBwYW5kYXMgbnVtcHkgbWF0cGxvdGxpYiBzY2lraXQtbGVhcm4KcHl0aG9uIHByZXBhcmVfZGF0YS5weSAgICAgICAjIOeUn+aIkCBhZHVsdC5jc3YKcHl0aG9uIHdhdGVybWFyay5weSAgICAgICAgICAjIOW1jOWFpSArIOajgOa1iwpweXRob24gZXh0cmFfc3RhdHMucHkgICAgICAgICMg5pS75Ye75qGj5L2N57uf6K6hCnB5dGhvbiBidWlsZF9yZXBvcnQucHkgICAgICAgIyDovpPlh7rlm77ooagKYGBgCgojIyDmlbDmja7mnaXmupAKClVDSSBNYWNoaW5lIExlYXJuaW5nIFJlcG9zaXRvcnkg4oCUIEFkdWx077yIQ2Vuc3VzIEluY29tZe+8ieaVsOaNrumbhu+8jOWFrOW8gOWPr+eUqOOAggoKPiDku4XnlKjkuo7or77nqIvlrp7pqozkuI7lrabmnK/lpI3njrDvvIzkuI3mtonlj4rku7vkvZXnnJ/lrp7kuKrkurrkv6Hmga/jgIIK
+# 数据库水印 · 分组水印与所有权追踪
+
+《大数据分析与安全》实验二：在关系型数据上嵌入分组水印，并测试它在三类攻击下的检出率，用于数据泄露后的所有权举证。
+
+## 做了什么
+
+1. **分组嵌入**：按主键哈希把元组分到若干组，每组用组内属性值的统计特征承载水印位，避免逐行改动单条记录。
+2. **检测**：按同一哈希规则重构分组，比对承载位与原始水印的匹配度，得到检出分数。
+3. **攻击测试**：逐档加码施加三类攻击，观察检出分数随攻击强度的变化
+   - 子集删除（按比例删除元组）
+   - 属性重排（打乱列/行顺序而不改值）
+   - 插入稀释（掺入无关记录稀释水印比例）
+4. **效用对比**：对嵌入水印前后的数据做分类任务对比，确认水印对可用性的影响。
+
+阈值取 T = 0.75。结论：属性重排几乎不掉分，子集删除在中低强度下仍可检出，插入稀释是唯一跌破阈值的攻击——这也是报告里给出的水印强度上限。
+
+## 目录
+
+```
+实验代码与结果/
+├── watermark.py          # 水印嵌入与检测
+├── extra_stats.py        # 攻击强度档位与统计
+├── prepare_data.py       # 数据清洗（UCI Adult）
+├── build_report.py       # 曲线与表格生成
+├── results.json          # 各攻击强度下的检出分数
+├── robustness.png        # 鲁棒性曲线
+├── utility_compare.png   # 效用对比
+└── 数据集_UCI/           # Adult 数据集
+实验2_数据库水印与所有权追踪_实验报告.pdf
+```
+
+## 运行
+
+```bash
+pip install pandas numpy matplotlib scikit-learn
+python prepare_data.py       # 生成 adult.csv
+python watermark.py          # 嵌入 + 检测
+python extra_stats.py        # 攻击档位统计
+python build_report.py       # 输出图表
+```
+
+## 数据来源
+
+UCI Machine Learning Repository — Adult（Census Income）数据集，公开可用。
+
+> 仅用于课程实验与学术复现，不涉及任何真实个人信息。
